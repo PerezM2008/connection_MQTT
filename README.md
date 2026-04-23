@@ -4,7 +4,7 @@
        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" alt="🎯" width="32" height="32"><h1>CONEXÃO MQTT - Message Queuing Telemetry Transport </h1>
     </picture>
     
-Neste projeto foi realizado uma conexão via protocólo MQTT em um sensor de Temperatura e Umidade.
+Neste projeto foi realizado uma conexão via protocólo MQTT em um sensor de Temperatura e Umidade. E o Broker AdafruitIO
 
 ### OBJETIVO:
 Entender como funciona a comunicação MQTT. Que é baseada em client <-> servidor, que será denominado como publisher e subscribe (publicação e assinatura). PUBLISHER é a "Requisição feita" e o SUBSCRIBE a "Resposta" e/ou "consulmo" da Publisher feita em uma resposta
