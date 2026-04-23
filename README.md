@@ -17,3 +17,5 @@ Esse tipo de comunicação é ideal para:
 
 ### Material de Apoio
 [MQTT.pdf](https://github.com/user-attachments/files/27025141/MQTT.pdf)
+
+<img width="1074" height="1074" alt="IMG_20260423_162459_274(1) (1)" src="https://github.com/user-attachments/assets/e755e678-a4fe-441d-83c2-d2dacc2a2dce" />
